@@ -6,8 +6,6 @@
 
 **Engineering Growth. Elevating Businesses.**
 
-Digital growth & technology studio helping businesses grow and lead online.
-
 ![Shopify](https://img.shields.io/badge/Shopify-0E3B2E?style=for-the-badge&logo=shopify&logoColor=C9A24B)
 ![WordPress](https://img.shields.io/badge/WordPress-0E3B2E?style=for-the-badge&logo=wordpress&logoColor=C9A24B)
 ![Flutter](https://img.shields.io/badge/Flutter-0E3B2E?style=for-the-badge&logo=flutter&logoColor=C9A24B)
@@ -17,6 +15,10 @@ Digital growth & technology studio helping businesses grow and lead online.
 </div>
 
 ---
+
+## About
+
+Vantora Labs is a digital growth and technology company helping businesses build, scale, and thrive in the modern digital landscape. Through innovative technology, strategic marketing, creative solutions, and intelligent automation, we transform business potential into measurable progress and lasting success.
 
 ## What We Do
 
