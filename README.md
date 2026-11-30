@@ -4,9 +4,9 @@
 
 # Vantora Labs
 
-**Build. Scale. Thrive.**
+**Engineering Growth. Elevating Businesses.**
 
-Digital growth & technology studio helping businesses build, scale, and thrive online.
+Digital growth & technology studio helping businesses grow and lead online.
 
 ![Shopify](https://img.shields.io/badge/Shopify-0E3B2E?style=for-the-badge&logo=shopify&logoColor=C9A24B)
 ![WordPress](https://img.shields.io/badge/WordPress-0E3B2E?style=for-the-badge&logo=wordpress&logoColor=C9A24B)
@@ -36,4 +36,4 @@ Digital growth & technology studio helping businesses build, scale, and thrive o
 
 📍 Punjab, Pakistan · Working with clients worldwide
 
-<div align="center"><sub>© Vantora Labs · Build. Scale. Thrive.</sub></div>
+<div align="center"><sub>© Vantora Labs · Engineering Growth. Elevating Businesses.</sub></div>
